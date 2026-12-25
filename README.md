@@ -21,8 +21,7 @@ ThrottOne – A query optimization tool built using React, TypeScript, and Vite.
 Ummeed – An AI-based advisory assistant designed to help tomato farmers access useful information.
 - 
 LearnTrack AI– A learning-related project built with React and FastAPI.
-- 
-Brain Tumor MRI Classification – My ongoing research work exploring deep learning and knowledge distillation for MRI image classification.
+-
 
 Beyond projects
 
