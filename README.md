@@ -35,6 +35,7 @@ I also spend time solving coding problems and strengthening my problem-solving s
 Certifications
 - Microsoft -- AI concepts for developers and technology professionals
 - Mathworks --  Machine learning techniques with matlab 
+- Azure Fundamentals -- Simplilearn
 - NPTEL – Management Information System
 - GUVI / HCL – Cloud AI in 90 Minutes
 - Building RAG Apps Using MongoDB
