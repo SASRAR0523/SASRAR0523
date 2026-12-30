@@ -31,6 +31,8 @@ I also spend time solving coding problems and strengthening my problem-solving s
 - Made 250+ submissions on CodeChef.
 - Achieved a Top 5 position in the Innovation Nexus Hackathon at MITS.
 - Completed a 50-day coding streak on Tap Academy.
+- Attended two webinars on AI, Automation & IPR Patents.
+
 
 Certifications
 - Microsoft -- AI concepts for developers and technology professionals
