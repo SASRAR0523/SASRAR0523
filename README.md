@@ -44,6 +44,6 @@ Certifications
 
 Let's connect
 
-I'm always open to learning, collaborating on projects, and exploring opportunities where I can grow as a developer.
+I'm always open to learning, collaborating on projects, and exploring opportunities where I can grow as a software developer !
 
 Thanks for visiting my profile!
